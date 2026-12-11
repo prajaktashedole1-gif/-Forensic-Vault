@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Frontend build output
+client/dist/
+dist/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Database & Runtime Evidence / Backups (do not commit private artifacts)
+server/forensic_vault.db
+server/forensic_vault.db-journal
+server/uploads/*
+!server/uploads/.gitkeep
+server/backups/*
+!server/backups/.gitkeep
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
