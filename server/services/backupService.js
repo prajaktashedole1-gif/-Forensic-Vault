@@ -5,7 +5,7 @@ const path = require('path');
 const { DB_PATH, saveDb, getOne, runInsert, createAuditLog, createNotification, getSetting } = require('../database');
 const { JWT_SECRET } = require('../middleware/auth');
 
-const BACKUPS_DIR = path.join(__dirname, '..', 'backups');
+const BACKUPS_DIR = path.join('/tmp', 'forensic-vault', 'backups');
 const UPLOADS_DIR = path.join(__dirname, '..', 'uploads');
 if (!fs.existsSync(BACKUPS_DIR)) fs.mkdirSync(BACKUPS_DIR, { recursive: true });
 if (!fs.existsSync(UPLOADS_DIR)) fs.mkdirSync(UPLOADS_DIR, { recursive: true });
